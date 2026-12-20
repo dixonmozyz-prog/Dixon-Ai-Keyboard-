@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:background="@color/bg_navy">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="DIXON AI KEYBOARD"
+        android:textColor="@color/gold"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.06"
+        android:layout_marginTop="48dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="100% Offline Tone &amp; Rewrite Keyboard (v2)"
+        android:textColor="@color/text_muted"
+        android:textSize="14sp"
+        android:layout_marginTop="8dp" />
+
+    <Button
+        android:id="@+id/btnEnable"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:text="1. Enable in Settings"
+        android:textAllCaps="false"
+        android:textColor="@color/text_white"
+        android:backgroundTint="@color/electric_blue"
+        android:layout_marginTop="40dp" />
+
+    <Button
+        android:id="@+id/btnSelect"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:text="2. Select Dixon AI Keyboard"
+        android:textAllCaps="false"
+        android:textColor="@color/bg_navy"
+        android:textStyle="bold"
+        android:backgroundTint="@color/gold"
+        android:layout_marginTop="14dp" />
+
+    <EditText
+        android:id="@+id/etTest"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Tap here to test your 8 tones..."
+        android:textColorHint="@color/text_muted"
+        android:textColor="@color/text_white"
+        android:background="@drawable/key_bg"
+        android:padding="14dp"
+        android:layout_marginTop="32dp"
+        android:minLines="3"
+        android:gravity="top" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="8 Offline Modes: Pro, Casual, Confident, Friendly, Funny, Savage, SMS (Shorthand), and Rephrase (Same Meaning)."
+        android:textColor="@color/text_muted"
+        android:textSize="12sp"
+        android:gravity="center"
+        android:layout_marginTop="18dp" />
+</LinearLayout>
